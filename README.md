@@ -1,4 +1,4 @@
-# HR-Analytics-Dashboard
+# HR-Analytics-Dashboard  - Tableau
 This project features an interactive HR Analytics Dashboard developed to help organizations analyze workforce data, track employee performance, and understand turnover trends. 
 The goal is to provide HR professionals with data-driven insights to improve employee retention and streamline organizational management.
 
